@@ -1,1 +1,30 @@
-hoge
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>gif変換</title>
+        <link rel="stylesheet" href="style.css">
+        <!-- エラーが出てるのが気持ち悪い -->
+        <link rel="icon" href="data:,">
+    </head>
+
+    <body>
+        <h1>GIF変換サイト</h1>
+        <li>
+            <ul>・サーバに保存されることはありません</ul>
+            <ul>・利用は自己責任でお願いします</ul>
+        </li>
+
+        <div id="dropArea" class="drop-area">
+            <p>ここに画像をドラッグ＆ドロップ</p>
+            <p>または</p>
+            <input type="file" id="fileInput" accept="image/*"/>
+            <label for="fileInput" class="select-button">
+                ファイルを選択
+            </label>
+        </div>
+        <div id="preview"></div>
+        <a id="downloadLink"></a>
+        <script type="module" src="main.js"></script>
+    </body>
+</html>

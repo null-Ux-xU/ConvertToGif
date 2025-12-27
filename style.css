@@ -1,0 +1,108 @@
+img {
+    max-width: 500px;
+    margin:  8px;
+}
+/* 基本のダークモード設定 */
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* ドラッグ＆ドロップエリア */
+.drop-area {
+    width: 90%;
+    max-width: 500px;
+    padding: 40px;
+    border: 2px dashed #444;
+    border-radius: 15px;
+    background-color: #1e1e1e;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* ドラッグ中のスタイル（JSでクラスを付け替える） */
+.drop-area.dragover {
+    background-color: #2c2c2c;
+    border-color: #8db6cf; 
+    transform: scale(1.02);
+}
+
+.drop-area p {
+    margin: 10px 0;
+    font-size: 1.1rem;
+    color: #bbb;
+}
+
+/* 実際のinput fileは隠す */
+#fileInput {
+    display: none;
+}
+
+/* ファイル選択ボタンを装飾 */
+.select-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #8db6cf;
+    color: #fff;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: background 0.2s;
+    cursor: pointer;
+}
+
+.select-button:hover {
+    background-color: #8db6cf;
+}
+
+/* プレビューエリア */
+#preview {
+    margin-top: 30px;
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+}
+
+#preview img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid #333;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* ダウンロードリンクをボタン風に */
+#downloadLink {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: #8db6cf;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: transform 0.2s, background 0.2s;
+}
+
+#downloadLink:not(:empty):hover {
+    background-color: #45a049;
+    transform: translateY(-2px);
+}
+
+/* リンクが空（テキストがない）の時は非表示 */
+#downloadLink:empty {
+    display: none;
+}
+li {
+    list-style: none;
+    margin-bottom: 20px;
+}
